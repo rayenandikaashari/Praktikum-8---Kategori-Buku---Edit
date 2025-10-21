@@ -1,0 +1,371 @@
+/* Reset default style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background: #f5f9ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+a button {
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Navbar */
+nav {
+    background: #0077b6;
+    padding: 12px 24px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: #caf0f8;
+}
+
+/* Main container */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 20px;
+    color: #023e8a;
+    font-size: 26px;
+}
+
+/* Button */
+button {
+    background: #0096c7;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #0077b6;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background: #0077b6;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background: #f1f9ff;
+}
+
+tr:hover {
+    background: #e3f2fd;
+}
+
+/* Home section */
+.home-intro {
+    background: #e6f2ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #023e8a;
+}
+
+.home-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* tabel Edit / Hapus */
+table form {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: inline;
+}
+table td form {
+    display: inline;
+}
+
+/* Form Container */
+form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 1000px;
+    margin: 15px 0 20px 0px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border: 1px solid #e3f2fd;
+}
+
+/* Form Group */
+form div {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Select */
+form select {
+    padding: 10px;
+    border: 1px solid #90e0ef;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: border 0.3s, background 0.3s;
+}
+
+form select:focus {
+    border: 1px solid #0077b6;
+    background: #f1f9ff;
+    box-shadow: 0 0 5px rgba(0, 119, 182, 0.3);
+}
+
+/* Label */
+form label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #0077b6;
+}
+
+/* Input */
+form input[type="text"] {
+    padding: 10px;
+    border: 1px solid #90e0ef;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: border 0.3s, background 0.3s;
+}
+
+form input[type="text"]:focus {
+    border: 1px solid #0077b6;
+    background: #f1f9ff;
+    box-shadow: 0 0 5px rgba(0, 119, 182, 0.3);
+}
+
+/* Submit Button */
+form button {
+    background: #0077b6;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #023e8a;
+}
+
+.funfact-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.funfact-list li {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    font-size: 16px;
+    line-height: 1.5;
+    transition: 0.3s;
+}
+
+.funfact-list li:hover {
+    background: #eef6ff;
+    border-color: #90caf9;
+    transform: translateX(4px);
+}
+
+/* LOGIN & REGISTER */
+.auth-container {
+    max-width: 400px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    border: 1px solid #e0f2ff;
+}
+
+.auth-container h1 {
+    text-align: center;
+    color: #0077b6;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-container label {
+    font-weight: bold;
+    color: #023e8a;
+    margin-bottom: 5px;
+}
+
+.auth-container input {
+    padding: 10px;
+    border: 1px solid #90e0ef;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.auth-container input:focus {
+    border-color: #0077b6;
+    box-shadow: 0 0 5px rgba(0,119,182,0.3);
+}
+
+.auth-container button {
+    background: #0077b6;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.auth-container button:hover {
+    background: #023e8a;
+}
+
+.auth-container p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.auth-container a {
+    color: #0077b6;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Auth Page */
+@media (max-width: 600px) {
+    .auth-container {
+        margin: 50px 20px;
+        padding: 20px;
+    }
+
+    .auth-container h1 {
+        font-size: 22px;
+    }
+}
+
+/* Tombol Logout */
+.logout-link {
+    background: #0077b6;
+    color: #ffffff;       
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.logout-link:hover {
+    background: #0096c7; 
+    transform: scale(1.05);
+}
+
+nav form {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-edit, .btn-hapus {
+    background: #0096c7;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 12px;
+}
+
+.btn-edit:hover, .btn-hapus:hover {
+    background: #0077b6;
+}
+
